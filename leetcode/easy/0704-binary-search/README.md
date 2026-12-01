@@ -43,8 +43,8 @@ Explanation: 2 does not exist in nums so return -1
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 9.9 MB (beats 32.94%)  
-**Submitted:** 2026-11-30T21:22:21.552Z  
+**Memory:** 9.8 MB (beats 57.27%)  
+**Submitted:** 2026-12-01T23:09:50.560Z  
 
 ```c
 int search(int* nums, int numsSize, int target) {
